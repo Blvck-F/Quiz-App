@@ -1,0 +1,77 @@
+[
+  {
+    "question": "Quelle est la langue la plus parlée au monde en nombre de locuteurs natifs ?",
+    "choices": ["Anglais", "Espagnol", "Mandarin", "Arabe"],
+    "answer": "Mandarin"
+  },
+  {
+    "question": "Qui a peint le plafond de la chapelle Sixtine au Vatican ?",
+    "choices": ["Léonard de Vinci", "Raphaël", "Michel-Ange", "Donatello"],
+    "answer": "Michel-Ange"
+  },
+  {
+    "question": "En quelle année l’homme a-t-il marché sur la Lune pour la première fois ?",
+    "choices": ["1965", "1969", "1972", "1959"],
+    "answer": "1969"
+  },
+  {
+    "question": "Quel est l’élément chimique dont le symbole est 'Fe' ?",
+    "choices": ["Fluor", "Fer", "Francium", "Phosphore"],
+    "answer": "Fer"
+  },
+  {
+    "question": "Quelle œuvre de littérature commence par « Longtemps, je me suis couché de bonne heure » ?",
+    "choices": ["Le Rouge et le Noir", "Madame Bovary", "À la recherche du temps perdu", "Les Misérables"],
+    "answer": "À la recherche du temps perdu"
+  },
+  {
+    "question": "Quel pays possède le plus grand nombre de fusils d’assaut par habitant ?",
+    "choices": ["États-Unis", "Suisse", "Yémen", "Serbie"],
+    "answer": "Yémen"
+  },
+  {
+    "question": "Qui a développé la théorie de la relativité restreinte ?",
+    "choices": ["Isaac Newton", "Albert Einstein", "Galilée", "Niels Bohr"],
+    "answer": "Albert Einstein"
+  },
+  {
+    "question": "Quel océan borde la côte Est de l’Afrique ?",
+    "choices": ["Atlantique", "Pacifique", "Arctique", "Indien"],
+    "answer": "Indien"
+  },
+  {
+    "question": "Quelle est la valeur de π (pi) approximée à 5 décimales ?",
+    "choices": ["3.14159", "3.14141", "3.14191", "3.14149"],
+    "answer": "3.14159"
+  },
+  {
+    "question": "Quel philosophe grec a été le maître d’Alexandre le Grand ?",
+    "choices": ["Socrate", "Platon", "Aristote", "Épicure"],
+    "answer": "Aristote"
+  },
+  {
+    "question": "Quelle est la plus grande planète du système solaire ?",
+    "choices": ["Terre", "Saturne", "Jupiter", "Uranus"],
+    "answer": "Jupiter"
+  },
+  {
+    "question": "Dans quel pays le fleuve Amazone prend-il sa source ?",
+    "choices": ["Brésil", "Colombie", "Pérou", "Équateur"],
+    "answer": "Pérou"
+  },
+  {
+    "question": "Quel prix prestigieux a été créé par l'inventeur de la dynamite ?",
+    "choices": ["Prix Nobel", "Prix Pulitzer", "Prix Goncourt", "Prix Lasker"],
+    "answer": "Prix Nobel"
+  },
+  {
+    "question": "Qui est l’auteur de 'L’Art de la guerre' ?",
+    "choices": ["Sun Tzu", "Lao Tseu", "Confucius", "Tchouang-Tseu"],
+    "answer": "Sun Tzu"
+  },
+  {
+    "question": "Quel pays a inventé le papier monnaie ?",
+    "choices": ["Grèce", "Chine", "Égypte", "Inde"],
+    "answer": "Chine"
+  }
+]
